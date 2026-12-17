@@ -13,7 +13,7 @@ title                    : "Jhardel Dasent"
 title_separator          : "-"
 name                     : &name "Jhardel Dasent"
 description              : &description "Jhardel Dasent, Ph.D. candidate at Scripps Institution of Oceanography studying granular physics, rheology, and earthquake physics"   # Update this with a general description of your site, this is the default if not overridden by a page
-url                      : https://jdasent.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
+url                      : https://jhardeldasent.com # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "jdasent/jdasent.github.io"
