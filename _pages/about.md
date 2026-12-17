@@ -13,8 +13,11 @@ I am interested in how near-surface fault zone sediments record and respond to d
 
 Research interests
 ------
-* Granular physics and rheology
+* Rheology of Earth materials
+* Fault mechanics
+* Granular and soft matter physics
 * Earthquake physics
 * Near-surface geohazards
+
 
 I am currently looking for postdoctoral positions beginning in 2027. My CV is [here](/files/Dasent_CV_1226.pdf).
