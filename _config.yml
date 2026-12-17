@@ -23,7 +23,7 @@ repository               : "jdasent/jdasent.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "headshot_jd.jpeg"
   name             : "Jhardel Dasent"
   pronouns         : # example: "she/her"  
   bio              : "Ph.D. Candidate, Earth Science"
