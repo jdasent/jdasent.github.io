@@ -25,10 +25,9 @@ author:
   # Biographic information
   avatar           : "headshot_jd_croppedforwebsite.jpeg"
   name             : "Jhardel Dasent"
-  pronouns         : # example: "she/her"  
+  pronouns         : "he/him" # example: "she/her"  
   bio              : "Ph.D. Candidate, Earth Science"
   location         : "La Jolla, CA"
-  employer         : "Scripps Institution of Oceanography, UC San Diego"
   uri              : # URL
   email            : "jdasent@ucsd.edu" 
 
