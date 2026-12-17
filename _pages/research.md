@@ -4,7 +4,7 @@ title: "Research"
 author_profile: true
 ---
 
-Current research
+Current projects
 ======
 
 ## Soft matter dynamics of the shallow southern San Andreas fault
