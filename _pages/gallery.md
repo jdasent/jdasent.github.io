@@ -47,7 +47,7 @@ Some moments from the field, the lab, and outreach.
     <video controls muted playsinline preload="metadata">
       <source src="/videos/rheometer_testing_solventTrap_clearance.mp4" type="video/mp4">
     </video>
-    <figcaption>Testing the clearance of the custom made solvent trap (white shell) and solvent trap hood (PDMS ring). </figcaption>
+    <figcaption>Clearance test for my custom solvent trap (white shell) and PDMS hood (ring). Torque readings confirm the upper geometry spins freely without touching either part, so the trap limits evaporation without adding friction to the measurements. </figcaption>
   </figure>
 </div>
 
