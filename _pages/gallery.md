@@ -21,7 +21,7 @@ Some moments from the field, the lab, and outreach.
   </figure>
   <figure>
     <a href="/images/gallery-field-2.jpg"><img src="/images/gallery-field-2.jpg" alt="Field photo"></a>
-    <figcaption>Your caption here</figcaption>
+    <figcaption>Field work</figcaption>
   </figure>
 </div>
 
@@ -29,7 +29,7 @@ Some moments from the field, the lab, and outreach.
 <div class="gallery">
   <figure>
     <a href="/images/gallery-lab-1.jpg"><img src="/images/gallery-lab-1.jpg" alt="Lab photo"></a>
-    <figcaption>Your caption here</figcaption>
+    <figcaption>Rheology experiments</figcaption>
   </figure>
 </div>
 
@@ -37,6 +37,6 @@ Some moments from the field, the lab, and outreach.
 <div class="gallery">
   <figure>
     <a href="/images/gallery-outreach-1.jpg"><img src="/images/gallery-outreach-1.jpg" alt="Outreach photo"></a>
-    <figcaption>Your caption here</figcaption>
+    <figcaption>GEOForce stuff</figcaption>
   </figure>
 </div>
