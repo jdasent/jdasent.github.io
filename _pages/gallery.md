@@ -34,9 +34,29 @@ Some moments from the field, the lab, and outreach.
 </div>
 
 ## Outreach
+
+### GeoFORCE Texas (2023)
+Teaching high school students the geologic history of the Pacific Northwest, in the classroom and in the field.
+
 <div class="gallery">
   <figure>
-    <a href="/images/beach_students.jpeg"><img src="/images/craterLake_selfie.jpeg" alt="Outreach photo"></a>
-    <figcaption>GEOForce stuff</figcaption>
+    <a href="/images/craterLake_selfie.jpeg"><img src="/images/craterLake_selfie.jpeg" alt="GeoFORCE outreach"></a>
+    <figcaption>Crater lake!</figcaption>
+  </figure>
+  <figure>
+    <a href="/images/beach_students.jpeg"><img src="/images/beach_students.jpeg" alt="GeoFORCE outreach"></a>
+    <figcaption>Heceta beach! </figcaption>
+  </figure>
+  <figure>
+    <a href="/images/geologicMap_Oregon.jpeg"><img src="/images/geologicMap_Oregon.jpeg" alt="GeoFORCE outreach"></a>
+    <figcaption>My handy teaching guide, a quick refresher on Oregon's complex geology before taking students into the field.</figcaption>
+  </figure>
+  <figure>
+    <a href="/images/multnomah_falls.jpeg"><img src="/images/multnomah_falls.jpeg" alt="GeoFORCE outreach"></a>
+    <figcaption>Oregon's tallest waterfall, near the Oregon/Washington state boundary.</figcaption>
+  </figure>
+  <figure>
+    <a href="/images/obsidian.jpeg"><img src="/images/obsidian.jpeg" alt="GeoFORCE outreach"></a>
+    <figcaption>A fascinating piece of obsidian from the Newberry National Volcanic Monument. I did not take the piece with me. </figcaption>
   </figure>
 </div>
