@@ -55,7 +55,7 @@ Some moments from the field, the lab, and outreach.
 <div class="gallery">
   <figure>
     <a href="/images/shear-cell-1.jpg"><img src="/images/bsm_biaxial_cell_dimensioning.jpeg" alt="Custom-built shear cell"></a>
-    <figcaption>Your caption here</figcaption>
+    <figcaption>Dimensioning the boundary stress set up of a custom build shear cell experiment. </figcaption>
   </figure>
 </div>
 ## Outreach
