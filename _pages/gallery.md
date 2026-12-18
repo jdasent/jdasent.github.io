@@ -5,10 +5,11 @@ author_profile: true
 ---
 
 <style>
-  .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1rem; margin-bottom: 2rem; align-items: start; }
-  .gallery figure { margin: 0; display: flex; flex-direction: column; justify-content: flex-start; align-items: stretch; }
-  .gallery img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 6px; display: block; }
-  .gallery figcaption { font-size: 0.8em; margin: 0.4em 0 0; padding: 0; text-align: left; }
+  .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1.5rem 1rem; margin-bottom: 2rem; align-items: start; }
+  .gallery figure { display: block; margin: 0; }
+  .gallery figure > a { display: block; }
+  .gallery img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 6px; margin: 0; }
+  .gallery figcaption { display: block; font-size: 0.8em; margin: 0.4em 0 0; text-align: left; }
 </style>
 
 Some moments from the field, the lab, and outreach.
