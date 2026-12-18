@@ -18,12 +18,20 @@ Some moments from the field, the lab, and outreach.
 ## In the field
 <div class="gallery">
   <figure>
-    <a href="/images/gallery-field-1.jpg"><img src="/images/gallery-field-1.jpg" alt="Field photo"></a>
-    <figcaption>Sampling along the San Andreas Fault, Ferrum, CA (2024)</figcaption>
+    <a href="/images/insitu_sedimentcore.jpeg"><img src="/images/insitu_sedimentcore.jpeg" alt="Field photo"></a>
+    <figcaption> Minimally disturbed sediment sampling along the San Andreas Fault, Ferrum, CA (2024). </figcaption>
   </figure>
   <figure>
-    <a href="/images/gallery-field-2.jpg"><img src="/images/gallery-field-2.jpg" alt="Field photo"></a>
-    <figcaption>Field work</figcaption>
+    <a href="/images/cored_trench_wall.jpeg"><img src="/images/cored_trench_wall.jpeg" alt="Field photo"></a>
+    <figcaption>Northwest facing trench wall showing cored sample locations. </figcaption>
+  </figure>
+  <figure>
+    <a href="/images/trench_sampling_team.jpeg"><img src="/images/trench_sampling_team.jpeg" alt="Field photo"></a>
+    <figcaption>Trench sampling team! Left to right: Jhardel Dasent, Dr. Vashan Wright, Dr. Melanie Adams, Drake Singleton, Richard Kilburn, Dr. Kate Scharer. </figcaption>
+  </figure>
+  <figure>
+    <a href="/images/trenchDigging_selfie.jpeg"><img src="/images/trenchDigging_selfie.jpeg" alt="Field photo"></a>
+    <figcaption>Hard at work, or hardly working? </figcaption>
   </figure>
 </div>
 
