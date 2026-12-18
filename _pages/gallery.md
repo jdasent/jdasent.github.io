@@ -16,6 +16,8 @@ author_profile: true
 Some moments from the field, the lab, and outreach.
 
 ## In the field
+
+### San Andreas Fault, Ferrum, CA (2024)
 <div class="gallery">
   <figure>
     <a href="/images/insitu_sedimentcore.jpeg"><img src="/images/insitu_sedimentcore.jpeg" alt="Field photo"></a>
