@@ -36,7 +36,7 @@ Some moments from the field, the lab, and outreach.
 ## Outreach
 <div class="gallery">
   <figure>
-    <a href="/images/gallery-outreach-1.jpg"><img src="/images/gallery-outreach-1.jpg" alt="Outreach photo"></a>
+    <a href="/images/beach_students.jpeg"><img src="/images/craterLake_selfie.jpeg" alt="Outreach photo"></a>
     <figcaption>GEOForce stuff</figcaption>
   </figure>
 </div>
