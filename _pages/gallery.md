@@ -41,7 +41,7 @@ Some moments from the field, the lab, and outreach.
   </figure>
   <figure>
     <video controls muted playsinline preload="metadata">
-      <source src="/videos/rheology-video.mp4" type="video/mp4">
+      <source src="/videos/rheometer_testing_solventTrap_clearance.mp4" type="video/mp4">
     </video>
     <figcaption>Your caption here</figcaption>
   </figure>
