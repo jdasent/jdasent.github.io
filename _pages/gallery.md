@@ -40,14 +40,14 @@ Some moments from the field, the lab, and outreach.
 ### Rheology
 <div class="gallery">
   <figure>
-    <a href="/images/lab-rheology-1.jpg"><img src="/images/example_sample&curves.jpeg" alt="Rheology experiment"></a>
-    <figcaption>Your caption here</figcaption>
+    <a href="/images/example_sample&curves.jpeg"><img src="/images/example_sample&curves.jpeg" alt="Rheology experiment"></a>
+    <figcaption>Suspension rheology example. </figcaption>
   </figure>
   <figure>
     <video controls muted playsinline preload="metadata">
       <source src="/videos/rheometer_testing_solventTrap_clearance.mp4" type="video/mp4">
     </video>
-    <figcaption>Your caption here</figcaption>
+    <figcaption>Testing the clearance of the custom made solvent trap (white shell) and solvent trap hood (PDMS ring). </figcaption>
   </figure>
 </div>
 
