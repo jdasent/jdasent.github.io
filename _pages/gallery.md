@@ -82,6 +82,6 @@ Teaching high school students the geologic history of the Pacific Northwest, in 
   </figure>
   <figure>
     <a href="/images/obsidian.jpeg"><img src="/images/obsidian.jpeg" alt="GeoFORCE outreach"></a>
-    <figcaption>A fascinating piece of obsidian from the Newberry National Volcanic Monument. I did not take the piece with me. </figcaption>
+    <figcaption>Obsidian at Newberry National Volcanic Monument: volcanic glass cooled too fast to grow crystals. I admired it and left it right where I found it. </figcaption>
   </figure>
 </div>
