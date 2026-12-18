@@ -32,11 +32,7 @@ Some moments from the field, the lab, and outreach.
 ### Rheology
 <div class="gallery">
   <figure>
-    <a href="/images/lab-rheology-1.jpg"><img src="/images/lab-rheology-1.jpg" alt="Rheology experiment"></a>
-    <figcaption>Your caption here</figcaption>
-  </figure>
-  <figure>
-    <a href="/images/lab-rheology-2.jpg"><img src="/images/lab-rheology-2.jpg" alt="Rheology experiment"></a>
+    <a href="/images/lab-rheology-1.jpg"><img src="/images/example_sample&curves.jpeg" alt="Rheology experiment"></a>
     <figcaption>Your caption here</figcaption>
   </figure>
   <figure>
@@ -50,7 +46,7 @@ Some moments from the field, the lab, and outreach.
 ### Custom-built shear cell
 <div class="gallery">
   <figure>
-    <a href="/images/shear-cell-1.jpg"><img src="/images/shear-cell-1.jpg" alt="Custom-built shear cell"></a>
+    <a href="/images/shear-cell-1.jpg"><img src="/images/bsm_biaxial_cell_dimensioning.jpeg" alt="Custom-built shear cell"></a>
     <figcaption>Your caption here</figcaption>
   </figure>
 </div>
