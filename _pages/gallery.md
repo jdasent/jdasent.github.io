@@ -86,4 +86,8 @@ Teaching high school students the geologic history of the Pacific Northwest, in 
     <a href="/images/obsidian.jpeg"><img src="/images/obsidian.jpeg" alt="GeoFORCE outreach"></a>
     <figcaption>Obsidian at Newberry National Volcanic Monument: volcanic glass cooled too fast to grow crystals. I admired it and left it right where I found it. </figcaption>
   </figure>
+  <figure>
+    <a href="/images/bigfoot"><img src="/images/bigfoot" alt="GeoFORCE outreach"></a>
+    <figcaption>Bigfoot :>) ! </figcaption>
+  </figure>
 </div>
