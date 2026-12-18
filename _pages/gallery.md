@@ -10,6 +10,7 @@ author_profile: true
   .gallery figure > a { display: block; }
   .gallery img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 6px; margin: 0; }
   .gallery figcaption { display: block; font-size: 0.8em; margin: 0.4em 0 0; text-align: left; }
+  .gallery video { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 6px; background: #000; }
 </style>
 
 Some moments from the field, the lab, and outreach.
@@ -27,13 +28,32 @@ Some moments from the field, the lab, and outreach.
 </div>
 
 ## In the lab
+
+### Rheology
 <div class="gallery">
   <figure>
-    <a href="/images/gallery-lab-1.jpg"><img src="/images/gallery-lab-1.jpg" alt="Lab photo"></a>
-    <figcaption>Rheology experiments</figcaption>
+    <a href="/images/lab-rheology-1.jpg"><img src="/images/lab-rheology-1.jpg" alt="Rheology experiment"></a>
+    <figcaption>Your caption here</figcaption>
+  </figure>
+  <figure>
+    <a href="/images/lab-rheology-2.jpg"><img src="/images/lab-rheology-2.jpg" alt="Rheology experiment"></a>
+    <figcaption>Your caption here</figcaption>
+  </figure>
+  <figure>
+    <video controls muted playsinline preload="metadata">
+      <source src="/videos/rheology-video.mp4" type="video/mp4">
+    </video>
+    <figcaption>Your caption here</figcaption>
   </figure>
 </div>
 
+### Custom-built shear cell
+<div class="gallery">
+  <figure>
+    <a href="/images/shear-cell-1.jpg"><img src="/images/shear-cell-1.jpg" alt="Custom-built shear cell"></a>
+    <figcaption>Your caption here</figcaption>
+  </figure>
+</div>
 ## Outreach
 
 ### GeoFORCE Texas (2023)
