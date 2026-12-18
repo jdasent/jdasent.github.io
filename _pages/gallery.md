@@ -27,7 +27,7 @@ Some moments from the field, the lab, and outreach.
   </figure>
   <figure>
     <a href="/images/trench_sampling_team.jpeg"><img src="/images/trench_sampling_team.jpeg" alt="Field photo"></a>
-    <figcaption>Trench sampling team! Left to right: Jhardel Dasent, Dr. Vashan Wright, Dr. Melanie Adams, Drake Singleton, Richard Kilburn, Dr. Kate Scharer. </figcaption>
+    <figcaption>Trench sampling team! Left to right: Jhardel Dasent, Dr. Vashan Wright, Dr. Melanie Adams, Drake Singleton, Richard Kilburn, and Dr. Kate Scharer. </figcaption>
   </figure>
   <figure>
     <a href="/images/trenchDigging_selfie.jpeg"><img src="/images/trenchDigging_selfie.jpeg" alt="Field photo"></a>
